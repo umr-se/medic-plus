@@ -66,7 +66,7 @@ An AI mini-chat agent is integrated into the platform to provide contextual assi
 | Database | MongoDB |
 | AI Integration | AI-powered Mini Chat Agent |
 
-## Project Screenshots
+## Project Dashboards
 
 <!-- Replace the image paths with your actual screenshot paths -->
 
